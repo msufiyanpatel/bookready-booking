@@ -1,0 +1,24 @@
+{
+	"name": "techoven/bookready",
+	"description": "Multi-site WordPress booking plugin with Stripe payments",
+	"type": "wordpress-plugin",
+	"license": "GPL-2.0-or-later",
+	"require": {
+		"php": ">=8.1",
+		"stripe/stripe-php": "^16.6"
+	},
+	"autoload": {
+		"psr-4": {
+			"BookReady\\": "includes/"
+		},
+		"classmap": [
+			"includes/",
+			"admin/"
+		]
+	},
+	"config": {
+		"optimize-autoloader": true,
+		"sort-packages": true,
+		"vendor-dir": "vendor"
+	}
+}

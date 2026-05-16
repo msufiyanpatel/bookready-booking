@@ -1,0 +1,20 @@
+{
+	"name": "bookready-plugin",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"build:admin": "cd src && vite build",
+		"build:public": "cd src-public && vite build",
+		"build": "npm run build:admin && npm run build:public",
+		"dev:admin": "cd src && vite",
+		"dev:public": "cd src-public && vite",
+		"package": "node scripts/package.mjs",
+		"composer:install": "powershell -ExecutionPolicy Bypass -File scripts/composer-install.ps1"
+	},
+	"dependencies": {
+		"@stripe/stripe-js": "^5.6.0"
+	},
+	"devDependencies": {
+		"vite": "^6.2.0"
+	}
+}

@@ -1,0 +1,11 @@
+node_modules/
+vendor/
+composer.phar
+src/dist/
+src-public/dist/
+*.log
+.DS_Store
+Thumbs.db
+bookready-v*.zip
+dist/
+.package-staging/

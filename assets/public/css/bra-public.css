@@ -1,0 +1,17 @@
+.bra-public {
+	max-width: 640px;
+	margin: 1.5rem auto;
+	padding: 1.5rem;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	background: #fff;
+}
+
+.bra-public__title {
+	margin: 0 0 1rem;
+	font-size: 1.5rem;
+}
+
+.bra-public__root {
+	min-height: 120px;
+}
